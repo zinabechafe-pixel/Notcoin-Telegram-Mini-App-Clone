@@ -109,8 +109,7 @@ const App = () => {
                 style={{
                   top: `${click.y - 42}px`,
                   left: `${click.x - 28}px`,
-                  animation: `float 1s ease-out`
-                }}
+                    animation: `float 1s ease-out forwards` }}
                 onAnimationEnd={() => handleAnimationEnd(click.id)}
               >
                 12
