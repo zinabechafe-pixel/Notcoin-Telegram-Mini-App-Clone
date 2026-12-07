@@ -73,6 +73,8 @@ const PdfPage = ({
   return (
     <div
       ref={wrapperRef}
+      data-render-state={state}
+      aria-busy={state !== 'ready'}
       className={`relative aspect-[17/22] w-full overflow-hidden bg-white ${className}`}
     >
       <canvas
